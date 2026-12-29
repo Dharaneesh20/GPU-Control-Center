@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=GPU Control Center
+GenericName=Graphics Mode Switcher
+Comment=Switch Hyprland UWSM GPU mode between Intel and NVIDIA
+Exec=gpu-control-center
+Icon=gpu-control-center
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=GPU;NVIDIA;Intel;Hyprland;UWSM;Graphics;
+StartupNotify=true
+StartupWMClass=dev.omarchy.GpuControlCenter
